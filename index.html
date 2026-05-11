@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المراجعة النهائية - البرمجة والذكاء الاصطناعي</title>
+    <style>
+        :root {
+            --primary: #004d7a;
+            --secondary: #0088cc;
+            --accent: #f39c12;
+            --success: #27ae60;
+            --bg: #f0f2f5;
+            --card: #ffffff;
+            --text: #2c3e50;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 15px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            text-align: center;
+            padding: 40px 15px;
+            border-bottom-left-radius: 40px;
+            border-bottom-right-radius: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            margin-bottom: 30px;
+        }
+
+        header h1 { margin: 0; font-size: 2rem; }
+        header .tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+        }
+
+        .section {
+            background: var(--card);
+            border-radius: 20px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            border-right: 8px solid var(--secondary);
+        }
+
+        h2 {
+            color: var(--primary);
+            font-size: 1.5rem;
+            margin-top: 0;
+            border-bottom: 2px solid #f0f2f5;
+            padding-bottom: 12px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .info-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .info-item {
+            background: #fdfdfd;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #edf2f7;
+            transition: transform 0.2s;
+        }
+
+        .info-item:hover {
+            transform: scale(1.02);
+            background: #f8fbff;
+        }
+
+        .info-item strong { color: var(--secondary); display: block; margin-bottom: 6px; font-size: 1.1rem; }
+
+        .q-card {
+            background: #fff;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid var(--accent);
+            border-radius: 12px;
+            padding: 18px;
+            margin-bottom: 15px;
+        }
+
+        .q-text { font-weight: bold; color: var(--primary); margin-bottom: 10px; display: block; font-size: 1.05rem; }
+        .a-text { color: var(--success); display: block; padding-right: 15px; border-right: 3px solid var(--success); font-weight: 500; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: #7f8c8d;
+            font-size: 1rem;
+        }
+
+        @media (min-width: 600px) {
+            header h1 { font-size: 2.8rem; }
+            .info-grid { grid-template-columns: 1fr 1fr; }
+            .container { padding: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="tag">المراجعة النهائية</div>
+        <h1>مادة البرمجة والذكاء الاصطناعي</h1>
+        <p>ملخص شامل للمفاهيم وبنك الأسئلة الاسترشادية</p>
+    </header>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>🌐 عالم الشبكات (Networks)</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>تعريف الشبكة</strong>
+                    مجموعة أجهزة متصلة معاً لمشاركة الموارد وتبادل البيانات الرقمية.
+                </div>
+                <div class="info-item">
+                    <strong>المدى الجغرافي</strong>
+                    تُقسم إلى LAN (للمساحات المحدودة كالمنازل) و WAN (للمساحات الشاسعة كالمدن).
+                </div>
+                <div class="info-item">
+                    <strong>عناوين الـ IP</strong>
+                    عنوان IPv4 يتكون من 4 مجموعات رقمية، وهو "البطاقة الشخصية" للجهاز على الإنترنت.
+                </div>
+                <div class="info-item">
+                    <strong>الألياف الضوئية</strong>
+                    تعتبر أسرع وسيلة سلكية لنقل البيانات لأنها تعتمد على النبضات الضوئية.
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>📊 قواعد البيانات (Databases)</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>الهيكل التنظيمي</strong>
+                    البيانات تُرتب في جداول؛ الصف يمثل "سجل" كامل، والعمود يمثل "حقل" محدد.
+                </div>
+                <div class="info-item">
+                    <strong>المفتاح الأساسي</strong>
+                    كود فريد (مثل الرقم القومي) لا يتكرر أبداً داخل الجدول الواحد لضمان دقة البيانات.
+                </div>
+                <div class="info-item">
+                    <strong>نظم الإدارة</strong>
+                    برامج مثل Microsoft Access هي المسؤولة عن تنظيم وبناء جداول البيانات.
+                </div>
+                <div class="info-item">
+                    <strong>التقارير والنماذج</strong>
+                    نستخدم النماذج لإدخال البيانات بسهولة، والتقارير لاستخراج النتائج وطباعتها.
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <h2>💻 البرمجة والذكاء الاصطناعي</h2>
+            <div class="info-grid">
+                <div class="info-item">
+                    <strong>مثلث الويب</strong>
+                    HTML للهيكل، CSS للتنسيق الجمالي، و JavaScript لإضافة الروح والحركة للموقع.
+                </div>
+                <div class="info-item">
+                    <strong>الخوارزميات</strong>
+                    هي خارطة الطريق لأي مبرمج؛ خطوات مرتبة ومنطقية تنتهي بحل المشكلة.
+                </div>
+                <div class="info-item">
+                    <strong>المتغيرات (Variables)</strong>
+                    مخازن في ذاكرة الحاسوب تحفظ القيم التي نحتاجها ونقوم بتغييرها لاحقاً.
+                </div>
+                <div class="info-item">
+                    <strong>الذكاء التوليدي</strong>
+                    أنظمة ذكية قادرة على ابتكار محتوى جديد (صور، نصوص، كود) بناءً على بيانات ضخمة.
+                </div>
+            </div>
+        </div>
+<div class="section">
+            <h2>❓ بنك الأسئلة الشامل (15 سؤالاً هاماً للامتحان)</h2>
+            
+            <div class="q-card">
+                <span class="q-text">1. ما هو الفرق بين الشبكة المحلية (LAN) والشبكة الواسعة (WAN)؟</span>
+                <span class="a-text">ج: الشبكة المحلية (LAN) تغطي مساحة صغيرة مثل مبنى، بينما الشبكة الواسعة (WAN) تغطي مساحات جغرافية كبيرة مثل المدن أو الإنترنت.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">2. ما هي وظيفة بروتوكول DNS؟</span>
+                <span class="a-text">ج: يعمل كدليل للهاتف؛ حيث يقوم بتحويل أسماء المواقع (مثل google.com) إلى عناوين IP التي تفهمها أجهزة الكمبيوتر.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">3. لماذا تعتبر الألياف الضوئية أفضل أنواع الكابلات السلكية؟</span>
+                <span class="a-text">ج: لأنها تتميز بسرعات نقل بيانات فائقة جداً ولا تتأثر بالتشويش الكهرومغناطيسي.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">4. ما هو "المفتاح الأساسي" (Primary Key) في قواعد البيانات؟</span>
+                <span class="a-text">ج: هو حقل فريد لا يتكرر لكل سجل (مثل رقم الجلوس)، ولا يمكن تركه فارغاً.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">5. ما الفرق بين "الحقل" (Field) و "السجل" (Record)؟</span>
+                <span class="a-text">ج: الحقل هو العمود (نوع واحد من البيانات)، أما السجل فهو الصف (مجموعة بيانات متكاملة لشخص أو شيء واحد).</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">6. ما هي وظيفة لغة HTML ولغة CSS في تصميم الويب؟</span>
+                <span class="a-text">ج: HTML تُستخدم لبناء "هيكل" الصفحة، بينما CSS تُستخدم لـ "تنسيق" الشكل والألوان والخطوط.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">7. متى نستخدم لغة JavaScript في صفحات الويب؟</span>
+                <span class="a-text">ج: نستخدمها لجعل الصفحة "تفاعلية"، مثل الأزرار التي تنفذ مهام أو التحقق من صحة البيانات.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">8. ما هي "الخوارزمية" (Algorithm)؟</span>
+                <span class="a-text">ج: هي مجموعة من الخطوات المرتبة منطقياً وتدريجياً التي تُتبع لحل مشكلة معينة.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">9. ما هو الذكاء الاصطناعي التوليدي (Generative AI)؟</span>
+                <span class="a-text">ج: هو نوع من الذكاء الاصطناعي قادر على إنشاء محتوى جديد (نصوص، صور، أكواد) بناءً على بيانات ضخمة.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">10. أي وسم يستخدم لربط ملف CSS خارجي بصفحة HTML؟</span>
+                <span class="a-text">ج: يتم ذلك باستخدام الوسم &lt;link&gt; الذي يُوضع داخل قسم الـ &lt;head&gt;.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">11. ما هي وظيفة عنوان الـ IP؟</span>
+                <span class="a-text">ج: تحديد موقع الجهاز على الشبكة بدقة لضمان وصول البيانات إليه.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">12. ما الفرق بين النماذج (Forms) والتقارير (Reports) في قواعد البيانات؟</span>
+                <span class="a-text">ج: النماذج تُستخدم لإدخال البيانات، والتقارير تُستخدم لعرض البيانات وتنسيقها للطباعة.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">13. ما هي دورة عمل المبرمج لحل المشكلات؟</span>
+                <span class="a-text">ج: تبدأ بفهم المشكلة، ثم وضع الخوارزمية، ثم كتابة الكود (البرمجة)، وأخيراً مرحلة الاختبار.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">14. هل يعتمد الذكاء الاصطناعي التوليدي على التخزين فقط؟</span>
+                <span class="a-text">ج: خطأ؛ بل يعتمد على النمذجة الاحتمالية لإنتاج إجابات ومحتوى جديد بناءً على ما تعلمه.</span>
+            </div>
+
+            <div class="q-card">
+                <span class="q-text">15. ما هي الوسوم الأساسية لكتابة العناوين والفقرات في HTML؟</span>
+                <span class="a-text">ج: نستخدم الوسوم من &lt;h1&gt; إلى &lt;h6&gt; للعناوين، والوسم &lt;p&gt; لكتابة الفقرات النصية.</span>
+            </div>
+        </div>
+
+        <footer>
+𓂀
+        </footer>
+    </div>
+
+</body>
+</html>
